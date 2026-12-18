@@ -1,0 +1,122 @@
+{
+  "item": {
+    "id": "com.yeyu.reader",
+    "restype": "quick_app",
+    "name": "页屿电子书",
+    "description": "# 页屿 · 看小说、短剧、漫画，还能装进手环\n\n不用注册，不用付费，打开就能看。想看的书实时从网上取，手机上看一半，抬手就能在手环上接着读。\n\n---\n\n## 能看什么\n\n| 内容             | 体验                              |\n| -------------- | ------------------------------- |\n| 📖 **小说**      | 左右翻页或上下滑动，字号字体随意调，段落还能评论        |\n| 🎧 **听书**      | 机器朗读和真人讲书，支持倍速、定时关闭、自动下一章，锁屏也能听 |\n| 🎬 **短剧 / 漫剧** | 播完自动下一集，能快进快退、调倍速、全屏看           |\n| 🖼 **漫画**      | 竖着往下滑，缓存过的断网也能看                 |\n| 🔍 **找书**      | 搜关键词或编号，有排行榜、作者主页和书评            |\n\n---\n\n## 两大亮点\n\n### 📱 ⌚ 手机和手环，进度接着走\n\n这是页屿最特别的地方——**同一本书，手机和手环都能看，进度自动同步**。\n\n- 出门只带手环，抬手就能读；回到手机，从同一句接着看，不会丢位置。\n- 手机一键「传书」，把书推进手环；新章节更新了，也能增量补进去。\n- 手环上能看到：读到第几章、累计读了多久、手环存了多少书。\n- App 启动后会静默连手环，连上自动同步，不用手动点。\n- 断线了会自动重连、接着没传完的章节续传。\n\n支持小米手环 9 / 10 / 11、9 Pro / 8 Pro、10 Pro、REDMI Watch 5 / 6，以及小米手表 S5 / S4 / S4 Sport / S3。装的时候按型号选对应的包就行。\n\n### 🌐 在线书源，不占手机空间\n\n页屿自己不存书，想看的内容实时从网络获取——**不用先下载一大堆书塞满手机**。\n\n- 搜到就能看，书城、榜单、分类随便逛。\n- 喜欢看的书可以整本下载下来，坐地铁、坐飞机没网也能看。\n- 手机还能当成一个\"在线书架\"：开启局域网共享后，同一 WiFi 下的其他设备也能读。\n- 之前在番茄看过的书架和进度，可以一键导进来，接着看不用重新找。\n- 想看的内容有更新，书架会亮出「待补 N 章」的提示，一键补齐。\n\n---\n\n## 顺手的小功能\n\n- **导出 EPUB**：把整本书打包成通用电子书，任何阅读器都能打开。\n- **换机搬家**：「设置 → 备份与恢复」导出文件，新手机上导入，书架和进度都还在。\n- **正文替换**：不想看的内容（比如某些词），可以设个规则本地替换掉。\n- **看着舒服**：官方 Material Design 3 界面，支持深色模式、OLED 纯黑和墨水屏黑白，主题和字体都能调。\n\n---\n\n## 开始使用\n\n1. 装页屿手机 App（Android 7.0 以上），不用注册，打开就能用。\n2. 想在手环上看：按手环型号装对应的快应用包，在「小米运动健康」里连上手环。\n3. 打开手机 App 底部「手环」tab，授权连接，选一本书点「传书」。\n4. 抬手，在手环上继续读。\n\n---\n\n> **说明**：本应用仅供学习研究使用。内容来自第三方公开接口，版权归原作者所有。使用后果自负，如有侵权请联系删除。",
+    "preview": [
+      "media/01_transfer.webp",
+      "media/02_sync.webp",
+      "media/03_sources.webp",
+      "media/04_reading.webp"
+    ],
+    "icon": "media/41e07839-638c-4f11-a397-7d1f0e5a6f51.webp",
+    "cover": "media/43e8886118e74.webp",
+    "author": [
+      {
+        "name": "hrk_a",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "米坛社区",
+      "url": "https://www.bandbbs.cn/resources/9206/",
+      "icon": "globe"
+    },
+    {
+      "title": "手机端",
+      "url": "https://pan.quark.cn/s/9baec0b43173",
+      "icon": "device-mobile-camera"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com/hrk666666/yeyu-reader",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmws3": {
+      "version": "V26.6.3.o62",
+      "file_name": "downloads/页屿手环端-小米手表S5-S4-S4Sport-S3.rpk",
+      "versionCode": 260603
+    },
+    "xmws441": {
+      "version": "V26.6.3.o62",
+      "file_name": "downloads/页屿手环端-小米手表S5-S4-S4Sport-S3.rpk",
+      "versionCode": 260603
+    },
+    "xmws4xring": {
+      "version": "V26.6.3.o62",
+      "file_name": "downloads/页屿手环端-小米手表S5-S4-S4Sport-S3.rpk",
+      "versionCode": 260603
+    },
+    "xmws4": {
+      "version": "V26.6.3.o62",
+      "file_name": "downloads/页屿手环端-小米手表S5-S4-S4Sport-S3.rpk",
+      "versionCode": 260603
+    },
+    "xmws541": {
+      "version": "V26.6.3.o62",
+      "file_name": "downloads/页屿手环端-小米手表S5-S4-S4Sport-S3.rpk",
+      "versionCode": 260603
+    },
+    "xmws5": {
+      "version": "V26.6.3.o62",
+      "file_name": "downloads/页屿手环端-小米手表S5-S4-S4Sport-S3.rpk",
+      "versionCode": 260603
+    },
+    "xmrw6": {
+      "version": "V26.6.3.rw",
+      "file_name": "downloads/页屿手环端-REDMIWatch5-6.rpk",
+      "versionCode": 260603
+    },
+    "xmrw5xring": {
+      "version": "V26.6.3.rw",
+      "file_name": "downloads/页屿手环端-REDMIWatch5-6.rpk",
+      "versionCode": 260603
+    },
+    "xmrw5": {
+      "version": "V26.6.3.rw",
+      "file_name": "downloads/页屿手环端-REDMIWatch5-6.rpk",
+      "versionCode": 260603
+    },
+    "xmb10": {
+      "version": "V26.6.3.o66",
+      "file_name": "downloads/页屿手环端-小米手环10-11.rpk",
+      "versionCode": 260603
+    },
+    "xmb10nfc": {
+      "version": "V26.6.3.o66",
+      "file_name": "downloads/页屿手环端-小米手环10-11.rpk",
+      "versionCode": 260603
+    },
+    "xmb11": {
+      "version": "V26.6.3.o66",
+      "file_name": "downloads/页屿手环端-小米手环10-11.rpk",
+      "versionCode": 260603
+    },
+    "xmb11nfc": {
+      "version": "V26.6.3.o66",
+      "file_name": "downloads/页屿手环端-小米手环10-11.rpk",
+      "versionCode": 260603
+    },
+    "xmb10p": {
+      "version": "V26.6.3.p67",
+      "file_name": "downloads/页屿手环端-小米手环10Pro.rpk",
+      "versionCode": 260603
+    },
+    "xmb9": {
+      "version": "V26.6.3.band",
+      "file_name": "downloads/页屿手环端-小米手环9.rpk",
+      "versionCode": 260603
+    },
+    "xmb9p": {
+      "version": "V26.6.3.n67",
+      "file_name": "downloads/页屿手环端-小米手环9Pro-8Pro.rpk",
+      "versionCode": 260603
+    }
+  },
+  "ext": {}
+}
